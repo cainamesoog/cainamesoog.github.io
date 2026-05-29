@@ -353,8 +353,8 @@
       <div class="hero-links">
         <a class="btn btn-primary" href="#projects">View Projects</a>
         <a class="btn btn-outline" href="mailto:jjw.jaywu@gmail.com">Email Me</a>
-        <a class="btn btn-outline" href="https://github.com/cainamesoog" target="_blank">GitHub</a>
-        <a class="btn btn-outline" href="www.linkedin.com/in/jay-wu-932a0a24a" target="_blank">LinkedIn</a>
+        <a class="btn btn-outline" href="github.com/cainamesoog" target="_blank">GitHub</a>
+        <a class="btn btn-outline" href="linkedin.com/in/jay-wu-932a0a24a" target="_blank">LinkedIn</a>
       </div>
     </div>
   </div>
@@ -539,8 +539,8 @@
     <p class="section-sub" style="margin:0 auto;max-width:440px;">I'm currently looking for full-time CS roles. If you have an opportunity or just want to chat, feel free to reach out.</p>
     <div class="contact-links">
       <a class="btn btn-primary" href="mailto:jjw.jaywu@gmail.com">jjw.jaywu@gmail.com</a>
-      <a class="btn btn-outline" href="https://github.com/cainamesoog" target="_blank">GitHub</a>
-      <a class="btn btn-outline" href="www.linkedin.com/in/jay-wu-932a0a24a" target="_blank">LinkedIn</a>
+      <a class="btn btn-outline" href="github.com/cainamesoog" target="_blank">GitHub</a>
+      <a class="btn btn-outline" href="linkedin.com/in/jay-wu-932a0a24a" target="_blank">LinkedIn</a>
     </div>
   </div>
 </section>
